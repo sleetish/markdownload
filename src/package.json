@@ -8,6 +8,7 @@
     "start:androidwin11": "adb connect 127.0.0.1:58526 && web-ext run -t firefox-android --adb-device 127.0.0.1:58526 --firefox-apk org.mozilla.fenix"
   },
   "devDependencies": {
-    "web-ext": "^7.4.0"
+    "dayjs": "^1.11.19",
+    "web-ext": "^9.1.0"
   }
 }

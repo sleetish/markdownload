@@ -289,7 +289,7 @@ function textReplace(string, article, disallowedChars = null) {
   if (matches && matches.forEach) {
     matches.forEach(match => {
       const format = match.substring(6, match.length - 1);
-      const dateString = moment(now).format(format);
+      const dateString = dayjs(now).format(format);
       string = string.replaceAll(match, dateString);
     });
   }
